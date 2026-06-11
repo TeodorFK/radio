@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  },
+  "name": "radio",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "Teoball",
+  "license": "ISC",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TeodorFK/radio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TeodorFK/radio/issues"
+  },
+  "homepage": "https://github.com/TeodorFK/radio#readme",
+  "description": ""
+}
